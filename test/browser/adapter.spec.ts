@@ -11,6 +11,9 @@ async function over(page: Page, selector: string) {
   const rect = await page.locator(selector).boundingBox();
   await page.mouse.move(rect!.x + 30, rect!.y + rect!.height / 2, { steps: 10 });
   await page.waitForTimeout(120);
+  // dnd-kit applies a move in the next animation frame; Linux WebKit runs a frame requested by an
+  // input handler only once the page requests another, so the drop would use the previous position.
+  await page.evaluate(() => new Promise(requestAnimationFrame));
 }
 async function order(page: Page, group = 'one') {
   return page
