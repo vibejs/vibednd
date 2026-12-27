@@ -1,6 +1,6 @@
 # Getting started
 
-VibeDND is a headless drag-and-drop adapter for Vibe.js 0.1. It uses modern dnd-kit DOM 0.5.1, with pointer and keyboard sensors, accessibility announcements and auto-scrolling enabled by default.
+VibeDND is a headless drag-and-drop adapter for Vibe.js 0.2. It uses modern dnd-kit DOM 0.5.1, with pointer and keyboard sensors, accessibility announcements and auto-scrolling enabled by default.
 
 ## Installation
 

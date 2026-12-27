@@ -12,4 +12,4 @@ Only drag start, target changes and drag end update application-facing refs. Poi
 
 Draggable and droppable metadata may use different generic types. The injected context's generic annotation is a caller assertion; share consistent schemas or use discriminated unions and runtime guards at application boundaries.
 
-Vibe 0.1 is client-rendered. Node import safety is tested; SSR and hydration are not claimed. No public render-function ABI or packaged component wrappers are required by the adapter.
+Node import safety is tested. Server rendering and hydration are not tested, and not claimed. No public render-function ABI or packaged component wrappers are required by the adapter.

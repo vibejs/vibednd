@@ -39,6 +39,6 @@ pnpm test:package   # packed independent consumer, Node import and tree shaking
 pnpm bench         # measured real-browser workloads
 ```
 
-Modern `@dnd-kit/dom`, `abstract`, `collision` and `helpers` are pinned to **0.5.1**, the npm stable version verified on 2026-10-26. No legacy dnd-kit, React or Vue runtime is used. Requires Vibe.js 0.1 and Node 24.15+ or 26+ for tooling. ESM, declarations and source maps are included.
+Modern `@dnd-kit/dom`, `abstract`, `collision` and `helpers` are pinned to **0.5.1**, the npm stable version verified on 2026-10-26. No legacy dnd-kit, React or Vue runtime is used. Requires Vibe.js 0.2 and Node 24.15+ or 26+ for tooling. ESM, declarations and source maps are included.
 
 MIT. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

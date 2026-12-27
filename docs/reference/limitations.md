@@ -1,6 +1,6 @@
 # Known limitations
 
-Vibe 0.1 has no stable public render-function or teleport ABI. The package ships composables rather than provider/list/overlay components. Optional Vibecn source components are compiled by the consumer.
+Vibe 0.2 has no stable public render-function or teleport ABI. The package ships composables rather than provider/list/overlay components. Optional Vibecn source components are compiled by the consumer.
 
 Sorting is deferred until accepted drop. It shows feedback and target indicators without optimistic sibling DOM movement. Native Sortable transitions apply to declarative commits. No claim of full spring-driven hover reflow is made.
 

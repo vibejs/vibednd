@@ -24,10 +24,10 @@ try {
     [
       'add',
       tarball,
-      '@usevibejs/ui@0.1.0',
-      '@usevibejs/compiler@0.1.0',
+      '@usevibejs/ui@0.2.0',
+      '@usevibejs/compiler@0.2.0',
       'typescript@7.0.2',
-      'vite@8.3.4',
+      'vite@8.3.8',
       '--ignore-scripts',
     ],
     consumer,
