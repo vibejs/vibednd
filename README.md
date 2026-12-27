@@ -2,13 +2,13 @@
 
 **Powerful Drag & Drop for Vibe.js**
 
+> **Experimental.** For now this library only gets security fixes, fixes for data loss, and support for new vibe.js versions.
+
 A headless, native Vibe.js integration for modern dnd-kit DOM. Pointer, touch and keyboard dragging; typed metadata; droppable eligibility; sortable lists/grids; multi-container transfers; handles, feedback, constraints and auto-scrolling.
 
 ```sh
 pnpm add @usevibejs/dnd @usevibejs/ui
 ```
-
-This local repository has not been published. To try it before release, run `pnpm build && pnpm pack` and install the generated tarball in a Vibe application.
 
 ```ts
 import { useTemplateRef } from '@usevibejs/ui';

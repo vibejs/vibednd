@@ -8,7 +8,7 @@ VibeDND is a headless drag-and-drop adapter for Vibe.js 0.1. It uses modern dnd-
 pnpm add @usevibejs/dnd @usevibejs/ui
 ```
 
-This repository is not published by the development workflow. Before an npm release, build and install its local tarball using pnpm pack. A consumer also needs matching @usevibejs/compiler and @usevibejs/ui versions.
+The application also needs matching @usevibejs/compiler and @usevibejs/ui versions.
 
 ## Quick start
 
