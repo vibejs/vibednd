@@ -45,10 +45,14 @@ test('axis and snap modifiers constrain engine feedback, and reduced motion is r
       .evaluate((el) => parseFloat(getComputedStyle(el).transitionDuration)),
   ).toBeLessThanOrEqual(0.00001);
 });
-test('accepted and rejected collision targets agree with final feedback', async ({ page }) => {
-  await page.goto('/#playground');
-  await page.getByRole('button', { name: 'Drop zones', exact: true }).click();
-  for (const target of ['Design', 'Restricted']) {
+// One page for each drag: dnd-kit ignores a press for some milliseconds after a drop.
+for (const [target, status] of [
+  ['Design', 'Delivered to Design'],
+  ['Restricted', 'No accepted destination'],
+] as const)
+  test(`a drop on ${target} agrees with the final feedback`, async ({ page }) => {
+    await page.goto('/#playground');
+    await page.getByRole('button', { name: 'Drop zones', exact: true }).click();
     const source = await page.locator('.parcel').boundingBox();
     const zone = await page.locator(`[data-zone="${target}"]`).boundingBox();
     await page.mouse.move(source!.x + 30, source!.y + 30);
@@ -57,11 +61,8 @@ test('accepted and rejected collision targets agree with final feedback', async 
     await page.mouse.move(zone!.x + zone!.width / 2, zone!.y + 30, { steps: 14 });
     await page.waitForTimeout(120);
     await page.mouse.up();
-    await expect(page.locator('.demo-status')).toHaveText(
-      target === 'Design' ? 'Delivered to Design' : 'No accepted destination',
-    );
-  }
-});
+    await expect(page.locator('.demo-status')).toHaveText(status);
+  });
 test('touch long press, drag and cancel use actual browser touch input', async ({
   browser,
   browserName,

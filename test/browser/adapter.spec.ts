@@ -1,5 +1,11 @@
 import { test, expect, type Page } from '@playwright/test';
+type Fixture = { fixture: { context: import('../../src/index.ts').DndContext } };
 async function start(page: Page, id: string) {
+  // dnd-kit ignores a press until it has finished the drop before it, some milliseconds after the
+  // new order is in the DOM.
+  await page.waitForFunction(
+    () => (window as unknown as Fixture).fixture.context.engine.dragOperation.status.idle,
+  );
   const rect = await page.getByRole('button', { name: `Move ${id}`, exact: true }).boundingBox();
   await page.mouse.move(rect!.x + 12, rect!.y + 10);
   await page.mouse.down();
