@@ -1,6 +1,6 @@
 # VibeDND
 
-**Powerful Drag & Drop for Vibe.js**
+**Headless drag and drop for vibe.js, powered by dnd-kit.**
 
 > **Experimental.** For now this library only gets security fixes, fixes for data loss, and support for new vibe.js versions.
 
