@@ -6,7 +6,7 @@ Sorting is deferred until accepted drop. It shows feedback and target indicators
 
 Cross-container transfer remounts item components, matching Vibe keyed-list ownership. Keyboard focus is restored by handle identity; durable local state belongs in application data.
 
-Virtualized/offscreen sorting is not supported. No VibeVirtual public implementation existed locally. SSR and hydration are not claimed. Node module import is verified.
+Sorting in a [virtualized list](../advanced/virtualization.md) and sorting offscreen items are not supported. SSR and hydration are not claimed. Node module import is verified.
 
 Automated accessibility checks cover keyboard, focus, accessible tree and announcement DOM; manual screen-reader compatibility is unverified. Touch browser emulation is not a physical-device certification. Browser coverage and any failing or skipped checks are recorded in the delivery report.
 

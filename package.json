@@ -1,7 +1,7 @@
 {
   "name": "@usevibejs/dnd",
   "version": "0.1.0",
-  "description": "Powerful Drag & Drop for Vibe.js — a headless modern dnd-kit DOM integration. Experimental.",
+  "description": "Headless drag and drop for vibe.js, powered by dnd-kit. Experimental.",
   "license": "MIT",
   "repository": {
     "type": "git",
